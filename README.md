@@ -26,7 +26,8 @@ I'm a student at American International University-Bangladesh, focused on softwa
 
 ![Java, TypeScript and PHP](https://skillicons.dev/icons?i=java,typescript,php)
 
-## 🚀 Featured project
+## 🚀 Featured projects
 | Project | Overview |
 | --- | --- |
 | [Privacy First AI Data Control Center](https://github.com/Privacy-First-AI-Data-Control-Center/Privacy-First-AI-Data-Control-Center) | Advanced web technology team project for privacy-first governance of AI coding assistants. |
+| [CHA-BAGAN OPS AI](https://github.com/shohagranasuvo/CHA-BAGAN-OPS-AI) | Team hackathon project: a FinTech incident operations console and backend self-healing platform. |
